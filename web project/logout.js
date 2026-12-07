@@ -6,8 +6,6 @@
  function updateNavbar() {
     
     var currentuser = JSON.parse(localStorage.getItem("currentuser"));
-
-    
     var guestLinks = document.getElementById("guestLinks");
     var userLinks = document.getElementById("userLinks");
 

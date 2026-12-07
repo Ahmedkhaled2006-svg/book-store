@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout </title>
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+
+    <div class="checkout-container">
+        <h2>Checkout Details</h2>
+        <p class="checkout-total">Total Amount: <strong>EGP <span id="checkoutTotal">0</span></strong></p>
+        
+        <form id="paymentForm">
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" id="fullName" placeholder=" Full Name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Shipping Address</label>
+                <input type="text" id="address" placeholder="Address" required>
+            </div>
+
+            <div class="form-group">
+                <label>Select Payment Method</label>
+                <div class="payment-methods">
+                    <label>
+                        <input type="radio" name="paymentMethod" value="cash" checked onclick="payment()"> Cash on Delivery
+                    </label>
+                    <label>
+                        <input type="radio" name="paymentMethod" value="card" onclick="payment()"> Credit Card
+                    </label>
+                </div>
+            </div>
+
+          
+            <div id="cardFields" class="card-fields" style="display: none;">
+                <div class="form-group">
+                    <label>Card Number</label>
+                    <input type="text" placeholder="1234 5678 9876 5432" maxlength="16" required>
+                </div>
+                <div class="card-details-row">
+                    <div class="form-group">
+                        <label>Expiry Date</label>
+                        <input type="text" placeholder="06/26 "  maxlength="5" required>
+                    </div>
+                    <div class="form-group">
+                        <label>CVV</label>
+                        <input type="password" placeholder="123"  maxlength="3" required>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit" class="confirm-btn">Confirm Order</button>
+        </form>
+    </div>
+
+    <script src="checkout.js"></script>
+</body>
+</html>
